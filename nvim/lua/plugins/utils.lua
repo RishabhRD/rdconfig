@@ -80,6 +80,19 @@ require("snacks").setup({
   picker = { enabled = true, ui_select = true },
 })
 
+local M = require("snacks.picker.core.main")
+M.new = function(opts)
+  opts = vim.tbl_extend("force", {
+    float = false,
+    file = true,
+    current = false,
+  }, opts or {})
+  local self = setmetatable({}, M)
+  self.opts = opts
+  self.win = vim.api.nvim_get_current_win()
+  return self
+end
+
 vim.api.nvim_create_autocmd("User", {
   pattern = "OilActionsPost",
   callback = function(event)

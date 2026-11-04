@@ -9,7 +9,7 @@ vim.pack.add({
   "https://github.com/tpope/vim-fugitive",
   "https://github.com/neovim/nvim-lspconfig",
   "https://github.com/mason-org/mason-lspconfig.nvim",
-  { src = "https://github.com/saghen/blink.cmp", version = "v1" },
+  { src = "https://github.com/Saghen/blink.cmp", version = vim.version.range("*") },
   { src = "https://github.com/romus204/tree-sitter-manager.nvim" },
 })
 
