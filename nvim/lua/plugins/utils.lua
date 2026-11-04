@@ -77,7 +77,17 @@ vim.keymap.set("n", "-", "<CMD>Oil<CR>", { desc = "Open parent directory" })
 
 require("snacks").setup({
   input = { enabled = true },
-  picker = { enabled = true, ui_select = true },
+  picker = {
+    enabled = true,
+    ui_select = true,
+    win = {
+      input = {
+        keys = {
+          ["q"] = { "qflist", mode = { "n" } },
+        },
+      },
+    },
+  },
 })
 
 local M = require("snacks.picker.core.main")
