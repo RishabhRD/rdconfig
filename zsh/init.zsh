@@ -65,6 +65,7 @@ function zle-keymap-select {
 ZSH_THEME="robbyrussell"
 plugins=(
   git
+  ssh-agent
   zsh-autosuggestions
   zsh-syntax-highlighting
   zsh-history-substring-search

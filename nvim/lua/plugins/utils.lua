@@ -49,7 +49,7 @@ vim.keymap.set("n", "<C-p>", function()
   harpoon.ui:toggle_quick_menu(harpoon:list())
 end)
 
-for i, key in pairs({ "j", "k", "l", ";" }) do
+for i, key in pairs({ "j", "k", "l", ";", ",", ".", "i", "o" }) do
   vim.keymap.set("n", string.format("<space>%s", key), function()
     harpoon:list():select(i)
   end)
